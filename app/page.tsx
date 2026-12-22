@@ -36,79 +36,59 @@ export default function ScholarshipGate() {
     message: "",
   })
 
-  const whatsappNumber = "923009880176"
-  const whatsappDisplay = "+92 300 9880176"
+  const whatsappNumber = "03145766372"
+  const whatsappDisplay = "+92 314 5766372"
 
   const universities = [
-    { name: "UC San Diego", logo: "UCSD", image: "/uc-san-diego-campus.jpg" },
-    { name: "Penn State", logo: "PSU", image: "/penn-state-campus.jpg" },
-    { name: "Rutgers", logo: "RUT", image: "/rutgers-university.jpg" },
-    { name: "UNC Chapel Hill", logo: "UNC", image: "/unc-chapel-hill.jpg" },
-    { name: "Virginia Tech", logo: "VT", image: "/virginia-tech-campus.jpg" },
-    { name: "University of Chicago", logo: "UChicago", image: "/university-of-chicago.jpg" },
-  ]
-
-  const whyChooseUs = [
     {
-      icon: Shield,
-      title: "Independent Guidance",
-      desc: "We are not consultants and have no contracts with universities. Our advice is 100% student-focused.",
+      name: "UC Berkeley",
+      logo: "UCB",
+      image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/ucberkeley-WzTCFaNhcMJ8GALiiw2RlrnOAfvVNo.jpg",
     },
     {
-      icon: Award,
-      title: "Proven Track Record",
-      desc: "Students have secured admits and scholarships at top U.S. universities.",
+      name: "Yale University",
+      logo: "Yale",
+      image:
+        "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/yleuniversity-90emmZOgbMAybIPKwYfw9KyknHX1lQ.webp",
     },
     {
-      icon: Users,
-      title: "Student-First Approach",
-      desc: "Personalized guidance based on your profile, goals, and budget.",
+      name: "Columbia University",
+      logo: "Columbia",
+      image:
+        "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/columbiauniversity-YZaFdDcE3oWNGnN9MafiAJzy1FCHeu.jpg",
     },
     {
-      icon: CheckCircle,
-      title: "End-to-End Support",
-      desc: "From shortlisting to SOPs, applications, and visa interview prep.",
-    },
-  ]
-
-  const services = [
-    { icon: Target, title: "University Shortlisting", desc: "Tailored to your GPA, budget, and career goals" },
-    { icon: FileText, title: "SOP & Essay Guidance", desc: "From structuring to final polish" },
-    { icon: BookOpen, title: "Application Handling", desc: "Forms, documents, and deadlines managed smoothly" },
-    { icon: DollarSign, title: "Scholarship & Funding", desc: "Maximize your chances of financial aid" },
-    { icon: MessageCircle, title: "Visa Interview Prep", desc: "Mock sessions and confidence-building" },
-    { icon: Plane, title: "Post-Admit Support", desc: "Housing, flights, and settling in the U.S." },
-  ]
-
-  const process = [
-    { step: "01", title: "Profile Review", desc: "Submit your details for free evaluation" },
-    { step: "02", title: "Customized Plan", desc: "Receive a shortlist of universities and SOP preparation support" },
-    { step: "03", title: "Application Support", desc: "Apply on time with professional guidance" },
-    {
-      step: "04",
-      title: "Scholarship + Visa Prep",
-      desc: "Secure funding and prepare confidently for your visa interview",
-    },
-  ]
-
-  const testimonials = [
-    {
-      text: "With Scholarship Gate's help, I got into Rutgers with a 50% scholarship.",
-      author: "Sarah M.",
-      degree: "MS Student",
+      name: "UC San Diego",
+      logo: "UCSD",
+      image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/ucsndeigo-uRUkV2RZNVEwdX95NTMsNYCNsRHEdP.jpg",
     },
     {
-      text: "The team guided me step-by-step, and I successfully secured my admit at UC San Diego.",
-      author: "Ahmed K.",
-      degree: "BS Student",
+      name: "Penn State",
+      logo: "PSU",
+      image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/pennstte-jEqvEiBXFWGbmMLbeO7LWCjxLYRNMs.jpg",
     },
-  ]
-
-  const stats = [
-    { icon: Users, value: "500+", label: "Students Helped" },
-    { icon: Award, value: "95%", label: "Success Rate" },
-    { icon: DollarSign, value: "$2M+", label: "Scholarships Secured" },
-    { icon: Globe, value: "50+", label: "Universities" },
+    {
+      name: "Rutgers",
+      logo: "RUT",
+      image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/rutgers-J1tFR10nJJc1459qZfcNtfCwEmSyKI.jpg",
+    },
+    {
+      name: "UNC Chapel Hill",
+      logo: "UNC",
+      image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/unc_chpelhill-fO4bRllUbPLP3MqyfIMRFTSjb13Frc.jpg",
+    },
+    {
+      name: "Virginia Tech",
+      logo: "VT",
+      image:
+        "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/virgini%20tech-bHRyRd2upz3HGK90MDCHpvJJ89v0AL.jpg",
+    },
+    {
+      name: "University of Chicago",
+      logo: "UChicago",
+      image:
+        "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/universityofchicgo-eQb2NwMpGLq6ECSDqFPHi17L9z4z1O.jpg",
+    },
   ]
 
   const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
@@ -250,8 +230,8 @@ export default function ScholarshipGate() {
               </h1>
               <p className="text-sm sm:text-base lg:text-xl text-gray-700 leading-relaxed">
                 We help <span className="font-semibold text-blue-600">BS and MS students</span> secure admits and
-                scholarships at leading universities such as UC San Diego, Penn State, Rutgers, Virginia Tech, UNC
-                Chapel Hill, and the University of Chicago.
+                scholarships at leading universities such as UC Berkeley, Yale University, Columbia University, UC San
+                Diego, Penn State, Rutgers, Virginia Tech, UNC Chapel Hill, and the University of Chicago.
               </p>
 
               <div className="bg-white p-3 sm:p-6 rounded-2xl shadow-xl border border-blue-100">
@@ -337,7 +317,12 @@ export default function ScholarshipGate() {
       <section className="py-12 sm:py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-8">
-            {stats.map((stat, idx) => (
+            {[
+              { icon: Users, value: "500+", label: "Students Helped" },
+              { icon: Award, value: "95%", label: "Success Rate" },
+              { icon: DollarSign, value: "$2M+", label: "Scholarships Secured" },
+              { icon: Globe, value: "50+", label: "Universities" },
+            ].map((stat, idx) => (
               <div key={idx} className="text-center group">
                 <div className="bg-gradient-to-br from-blue-50 to-indigo-50 w-12 sm:w-16 h-12 sm:h-16 rounded-2xl flex items-center justify-center mx-auto mb-2 sm:mb-4 group-hover:scale-110 transition-transform shadow-md">
                   <stat.icon className="w-6 sm:w-8 h-6 sm:h-8 text-blue-600" />
@@ -374,8 +359,8 @@ export default function ScholarshipGate() {
                 {/* Top accent bar */}
                 <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-blue-600 via-indigo-600 to-purple-600 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
 
-                {/* University Logo Section */}
-                <div className="bg-gradient-to-br from-blue-50 via-indigo-50 to-purple-50 p-8 sm:p-12 flex items-center justify-center min-h-48 relative overflow-hidden">
+                {/* University Logo Section - Fixed square aspect ratio for equal image dimensions */}
+                <div className="bg-gradient-to-br from-blue-50 via-indigo-50 to-purple-50 w-full h-64 sm:h-72 flex items-center justify-center relative overflow-hidden">
                   {uni.image ? (
                     <img
                       src={uni.image || "/placeholder.svg"}
@@ -448,7 +433,28 @@ export default function ScholarshipGate() {
             </p>
           </div>
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-8">
-            {whyChooseUs.map((item, idx) => (
+            {[
+              {
+                icon: Shield,
+                title: "Independent Guidance",
+                desc: "We are not consultants and have no contracts with universities. Our advice is 100% student-focused.",
+              },
+              {
+                icon: Award,
+                title: "Proven Track Record",
+                desc: "Students have secured admits and scholarships at top U.S. universities.",
+              },
+              {
+                icon: Users,
+                title: "Student-First Approach",
+                desc: "Personalized guidance based on your profile, goals, and budget.",
+              },
+              {
+                icon: CheckCircle,
+                title: "End-to-End Support",
+                desc: "From shortlisting to SOPs, applications, and visa interview prep.",
+              },
+            ].map((item, idx) => (
               <div
                 key={idx}
                 className="bg-white p-4 sm:p-8 rounded-2xl shadow-md hover:shadow-2xl transition-all border-t-4 border-blue-600 group hover:-translate-y-2"
@@ -474,7 +480,7 @@ export default function ScholarshipGate() {
           <div className="grid md:grid-cols-3 gap-4 sm:gap-6">
             <div className="relative rounded-2xl overflow-hidden shadow-xl group">
               <img
-                src="/virginia-tech-campus.jpg"
+                src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?w=400&h=300&fit=crop&q=80"
                 alt="Virginia Tech campus"
                 className="w-full h-48 sm:h-64 object-cover group-hover:scale-110 transition-transform duration-500"
               />
@@ -531,7 +537,18 @@ export default function ScholarshipGate() {
             <p className="text-base sm:text-xl text-blue-100">Hear from students who achieved their dreams</p>
           </div>
           <div className="grid md:grid-cols-2 gap-4 sm:gap-8">
-            {testimonials.map((testimonial, idx) => (
+            {[
+              {
+                text: "With Scholarship Gate's help, I got into Rutgers with a 50% scholarship.",
+                author: "Sarah M.",
+                degree: "MS Student",
+              },
+              {
+                text: "The team guided me step-by-step, and I successfully secured my admit at UC San Diego.",
+                author: "Ahmed K.",
+                degree: "BS Student",
+              },
+            ].map((testimonial, idx) => (
               <div
                 key={idx}
                 className="bg-white text-gray-900 p-4 sm:p-8 rounded-2xl shadow-2xl hover:shadow-3xl transition-all hover:-translate-y-2"
@@ -568,7 +585,22 @@ export default function ScholarshipGate() {
             <p className="text-base sm:text-xl text-gray-600">Comprehensive support throughout your journey</p>
           </div>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-8">
-            {services.map((service, idx) => (
+            {[
+              {
+                icon: Target,
+                title: "University Shortlisting",
+                desc: "Tailored to your GPA, budget, and career goals",
+              },
+              { icon: FileText, title: "SOP & Essay Guidance", desc: "From structuring to final polish" },
+              {
+                icon: BookOpen,
+                title: "Application Handling",
+                desc: "Forms, documents, and deadlines managed smoothly",
+              },
+              { icon: DollarSign, title: "Scholarship & Funding", desc: "Maximize your chances of financial aid" },
+              { icon: MessageCircle, title: "Visa Interview Prep", desc: "Mock sessions and confidence-building" },
+              { icon: Plane, title: "Post-Admit Support", desc: "Housing, flights, and settling in the U.S." },
+            ].map((service, idx) => (
               <div
                 key={idx}
                 className="bg-gradient-to-br from-blue-50 to-indigo-50 p-4 sm:p-8 rounded-2xl hover:shadow-2xl transition-all border border-blue-100 group hover:-translate-y-2"
@@ -595,7 +627,20 @@ export default function ScholarshipGate() {
             <p className="text-base sm:text-xl text-gray-600">Simple 4-step process to your dream university</p>
           </div>
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-8">
-            {process.map((item, idx) => (
+            {[
+              { step: "01", title: "Profile Review", desc: "Submit your details for free evaluation" },
+              {
+                step: "02",
+                title: "Customized Plan",
+                desc: "Receive a shortlist of universities and SOP preparation support",
+              },
+              { step: "03", title: "Application Support", desc: "Apply on time with professional guidance" },
+              {
+                step: "04",
+                title: "Scholarship + Visa Prep",
+                desc: "Secure funding and prepare confidently for your visa interview",
+              },
+            ].map((item, idx) => (
               <div key={idx} className="relative">
                 <div className="bg-white p-4 sm:p-8 rounded-2xl shadow-lg hover:shadow-2xl transition-all group hover:-translate-y-2">
                   <div className="bg-gradient-to-br from-blue-600 to-indigo-600 text-white w-12 sm:w-16 h-12 sm:h-16 rounded-2xl flex items-center justify-center text-xl sm:text-2xl font-bold mb-4 sm:mb-6 mx-auto shadow-lg group-hover:scale-110 transition-transform">
@@ -606,7 +651,7 @@ export default function ScholarshipGate() {
                   </h3>
                   <p className="text-xs sm:text-base text-gray-600 text-center leading-relaxed">{item.desc}</p>
                 </div>
-                {idx < process.length - 1 && (
+                {idx < 3 && (
                   <div className="hidden lg:block absolute top-1/2 -right-4 transform -translate-y-1/2 z-10">
                     <ChevronRight className="w-8 h-8 text-blue-400" />
                   </div>
@@ -664,7 +709,7 @@ export default function ScholarshipGate() {
                   </div>
                   <div>
                     <h3 className="font-bold text-gray-900 mb-1 text-base sm:text-lg">Email</h3>
-                    <p className="text-sm sm:text-base text-gray-600">info@scholarshipgate.com</p>
+                    <p className="text-sm sm:text-base text-gray-600">ajarahmed13@gmail.com</p>
                   </div>
                 </div>
                 <div className="flex items-start space-x-3 sm:space-x-4 p-3 sm:p-5 bg-white rounded-xl shadow-md hover:shadow-lg transition-all group">
